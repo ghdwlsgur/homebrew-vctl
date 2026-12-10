@@ -6,20 +6,20 @@ require_relative "../lib/private_strategy"
 class Vctl < Formula
   desc "Vault-backed infrastructure access CLI"
   homepage "https://github.com/ghdwlsgur/vctl"
-  version "0.28.0"
+  version "0.28.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.0/vctl_0.28.0_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "5c938e78b2dc6d450c9f1997d11a2b575d33f86714d68b42133000f5c36cc78b"
+      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.1/vctl_0.28.1_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "2552765850d6f96c74e65c81b933521932b7c21dc9337fe5df6a9ee132261c00"
 
       define_method(:install) do
         bin.install "vctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.0/vctl_0.28.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "7a89f0978c2af01d4b6c29e2cb0fb717e8d6c748730c548c4e759c27e0b650b7"
+      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.1/vctl_0.28.1_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "2bacc32ff278c3b1d8d71ed9374eac1242629399098eafc2193a8bef73739f82"
 
       define_method(:install) do
         bin.install "vctl"
@@ -29,15 +29,15 @@ class Vctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.0/vctl_0.28.0_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "5b310a8f98a06603c6fc5170586a8ce727527ce5cc6077adb459b72ba615e1d9"
+      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.1/vctl_0.28.1_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "b86b498c293683bc8297502c663a7fd6241464c2f81eae5dff3a0840845f3363"
       define_method(:install) do
         bin.install "vctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.0/vctl_0.28.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "4eb76017bf8ea65bfdb6f43ceca4c01d76f2d428cf8bcb45aeb9168359498d39"
+      url "https://github.com/ghdwlsgur/vctl/releases/download/v0.28.1/vctl_0.28.1_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f0aefd1a15fe11b5f5dc04223c6e8f8baf4dbc5208eaaa64ee7d42af4e94b15f"
       define_method(:install) do
         bin.install "vctl"
       end
